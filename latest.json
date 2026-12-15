@@ -1,0 +1,8 @@
+{
+  "packages": {
+    "darwin/universal/dmg": "https://downloads.claude.ai/releases/darwin/universal/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.dmg",
+    "win32/arm64/msix": "https://downloads.claude.ai/releases/win32/arm64/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.msix",
+    "win32/x64/msix": "https://downloads.claude.ai/releases/win32/x64/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.msix"
+  },
+  "version": "19.9903.1"
+}
