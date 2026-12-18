@@ -1,8 +1,8 @@
 {
   "packages": {
-    "darwin/universal/dmg": "https://downloads.claude.ai/releases/darwin/universal/19.28495.1/Claude-be6e82c95ab7bafdada597dc61e8c231289b62a4.dmg",
-    "win32/arm64/msix": "https://downloads.claude.ai/releases/win32/arm64/19.28495.1/Claude-be6e82c95ab7bafdada597dc61e8c231289b62a4.msix",
-    "win32/x64/msix": "https://downloads.claude.ai/releases/win32/x64/19.28495.1/Claude-be6e82c95ab7bafdada597dc61e8c231289b62a4.msix"
+    "darwin/universal/dmg": "https://downloads.claude.ai/releases/darwin/universal/19.39161.1/Claude-9ab2d3fb0dee39a67278fb51fcc4e138527c5d7f.dmg",
+    "win32/arm64/msix": "https://downloads.claude.ai/releases/win32/arm64/19.39161.1/Claude-9ab2d3fb0dee39a67278fb51fcc4e138527c5d7f.msix",
+    "win32/x64/msix": "https://downloads.claude.ai/releases/win32/x64/19.39161.1/Claude-9ab2d3fb0dee39a67278fb51fcc4e138527c5d7f.msix"
   },
-  "version": "19.28495.1"
+  "version": "19.39161.1"
 }
