@@ -1,8 +1,8 @@
 {
   "packages": {
-    "darwin/universal/dmg": "https://downloads.claude.ai/releases/darwin/universal/20.3155.2/Claude-1847149e60d3b83cb48e04053a2fc80581d4eea5.dmg",
-    "win32/arm64/msix": "https://downloads.claude.ai/releases/win32/arm64/20.3155.2/Claude-1847149e60d3b83cb48e04053a2fc80581d4eea5.msix",
-    "win32/x64/msix": "https://downloads.claude.ai/releases/win32/x64/20.3155.2/Claude-1847149e60d3b83cb48e04053a2fc80581d4eea5.msix"
+    "darwin/universal/dmg": "https://downloads.claude.ai/releases/darwin/universal/20.10192.0/Claude-35bae62d8dfb7e99f3f7794e6d95be862c94a78d.dmg",
+    "win32/arm64/msix": "https://downloads.claude.ai/releases/win32/arm64/20.10192.0/Claude-35bae62d8dfb7e99f3f7794e6d95be862c94a78d.msix",
+    "win32/x64/msix": "https://downloads.claude.ai/releases/win32/x64/20.10192.0/Claude-35bae62d8dfb7e99f3f7794e6d95be862c94a78d.msix"
   },
-  "version": "20.3155.2"
+  "version": "20.10192.0"
 }
